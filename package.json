@@ -6,16 +6,15 @@
     "admin",
     "backend"
   ],
-
   "scripts": {
-    "dev:user": "npm --prefix user run dev",
-    "build:user": "npm --prefix user run build",
+    "dev:user": "node init && npm --prefix user run dev",
+    "build:user": "node init && npm --prefix user run build",
     "preview:user": "npm --prefix user run preview",
-    "dev:admin": "npm --prefix admin run dev",
-    "build:admin": "npm --prefix admin run build",
+    "dev:admin": "node init && npm --prefix admin run dev",
+    "build:admin": "node init && npm --prefix admin run build",
     "preview:admin": "npm --prefix admin run preview",
-    "dev:backend": "npm --prefix backend run dev",
-    "build:backend": "npm --prefix backend run build",
-    "start:backend": "npm --prefix backend run start"
+    "dev:backend": "node init && npm --prefix backend run dev",
+    "build:backend": "node init && npm --prefix backend run build",
+    "start:backend": "node init && npm --prefix backend run start"
   }
 }
